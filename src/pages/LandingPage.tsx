@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Sparkles, Brain, Heart, Users, Star } from 'lucide-react';
+// import { Sparkles, Brain, Heart, Users, Star } from 'lucide-react';
 
 const LandingPage: React.FC = () => {
   return (

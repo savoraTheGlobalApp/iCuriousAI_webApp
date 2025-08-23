@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useUser } from '../contexts/UserContext';
 import Navigation from '../components/Navigation';
-import { Users, Trophy, UserPlus, Crown, Star } from 'lucide-react';
+import { Users, Trophy, UserPlus } from 'lucide-react';
 import { mockFriends } from '../data/mockData';
 
 const FriendsPage: React.FC = () => {

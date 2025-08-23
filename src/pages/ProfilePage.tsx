@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { useUser } from '../contexts/UserContext';
 import { useTasks } from '../contexts/TaskContext';
 import Navigation from '../components/Navigation';
-import { Trophy, Award, Target, Calendar, Star, Coins } from 'lucide-react';
+import { Trophy, Target, Calendar } from 'lucide-react';
 
 const ProfilePage: React.FC = () => {
   const { currentUser } = useUser();
@@ -16,8 +16,8 @@ const ProfilePage: React.FC = () => {
   const totalTasksCount = userTasks.length;
   const completionPercentage = totalTasksCount > 0 ? (completedTasksCount / totalTasksCount) * 100 : 0;
 
-  const unlockedAchievements = achievements.filter(ach => ach.isUnlocked);
-  const lockedAchievements = achievements.filter(ach => !ach.isUnlocked);
+  // const unlockedAchievements = achievements.filter(ach => ach.isUnlocked);
+  // const lockedAchievements = achievements.filter(ach => !ach.isUnlocked);
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-400 via-purple-500 to-pink-400">

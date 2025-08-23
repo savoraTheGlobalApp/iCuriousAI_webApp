@@ -6,12 +6,12 @@ import { useTasks } from '../contexts/TaskContext';
 import Navigation from '../components/Navigation';
 import DailyMissionCard from '../components/DailyMissionCard';
 import TaskCard from '../components/TaskCard';
-import { Home, Target, BookOpen, Users, Trophy, Coins } from 'lucide-react';
+import { Target, BookOpen } from 'lucide-react';
 
 const Dashboard: React.FC = () => {
   const navigate = useNavigate();
   const { currentUser } = useUser();
-  const { dailyMissions, tasks, getTasksByGrade } = useTasks();
+  const { dailyMissions, getTasksByGrade } = useTasks();
 
   useEffect(() => {
     if (!currentUser) {

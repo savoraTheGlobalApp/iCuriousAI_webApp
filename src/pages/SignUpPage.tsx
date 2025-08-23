@@ -12,7 +12,7 @@ const SignUpPage: React.FC = () => {
   const [step, setStep] = useState(1);
 
   const grades: Grade[] = ['KG', '1', '2', '3', '4', '5', '6', '7', '8'];
-  const avatars = ['🐱', '🦄', '🐼', '🦋', '🐸', '🦁', '🐯', '🐨', '🐵', '🦊'];
+  // const avatars = ['🐱', '🦄', '🐼', '🦋', '🐸', '🦁', '🐯', '🐨', '🐵', '🦊'];
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();

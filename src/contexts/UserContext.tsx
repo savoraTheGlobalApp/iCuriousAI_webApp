@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
 import { User, Grade } from '../types';
-import { mockUsers } from '../data/mockData';
+// import { mockUsers } from '../data/mockData';
 
 interface UserContextType {
   currentUser: User | null;

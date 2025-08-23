@@ -3,8 +3,8 @@ import { motion } from 'framer-motion';
 import { useUser } from '../contexts/UserContext';
 import { useTasks } from '../contexts/TaskContext';
 import Navigation from '../components/Navigation';
-import { BookOpen, Play, CheckCircle, Award } from 'lucide-react';
-import { LearningModule, Question } from '../types';
+import { BookOpen, Play, CheckCircle } from 'lucide-react';
+import { LearningModule } from '../types';
 
 const LearningPage: React.FC = () => {
   const { currentUser, completeModule, updateCoins } = useUser();
